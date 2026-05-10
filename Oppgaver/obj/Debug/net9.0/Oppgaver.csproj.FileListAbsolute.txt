@@ -1,0 +1,11 @@
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/Oppgaver.GeneratedMSBuildEditorConfig.editorconfig
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/Oppgaver.AssemblyInfoInputs.cache
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/Oppgaver.AssemblyInfo.cs
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/Oppgaver.csproj.CoreCompileInputs.cache
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/bin/Debug/net9.0/Oppgaver.deps.json
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/bin/Debug/net9.0/Oppgaver.dll
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/bin/Debug/net9.0/Oppgaver.pdb
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/Oppgaver.dll
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/refint/Oppgaver.dll
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/Oppgaver.pdb
+/home/magnus/Documents/other/xledger_intervju/Oppgaver/obj/Debug/net9.0/ref/Oppgaver.dll
